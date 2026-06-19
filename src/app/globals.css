@@ -1,0 +1,32 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+@custom-variant dark (&:where(.dark, .dark *));
+
+/*
+  PLACEHOLDER FILE — your real globals.css was not shared with me, so these
+  values are a guess based on the purple/blue palette already visible in
+  page.js's Tailwind classes. If you have your own globals.css, use that
+  instead and just make sure it defines: --border, --accent, --text-dim,
+  and the @custom-variant line above (needed for the dark mode toggle).
+*/
+:root {
+  --border: #e4e1f5;
+  --accent: #7c3aed;
+  --text-dim: #8b8aa0;
+}
+
+.dark {
+  --border: #3b3354;
+  --accent: #c4b5fd;
+  --text-dim: #a89fc4;
+}
+
+body {
+  color: #000;
+  background: #fff;
+}
+
+.dark body {
+  background: #161320;
+  color: #f1f0f5;
+}
