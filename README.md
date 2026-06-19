@@ -1,7 +1,10 @@
-# DocMiracle
+## DocMiracle – Chat With Your Documents
 
-An AI-powered multi-document chat assistant built with Next.js and Groq that answers questions strictly from uploaded documents, supports PDF image understanding, and provides text-to-speech responses.
+DocMiracle is an AI-powered document chat web application built with Next.js and Groq. It allows users to upload multiple documents and interact with them through a conversational interface. The application generates responses strictly from the uploaded content, supports PDF image and diagram understanding, and provides text-to-speech functionality for an enhanced user experience.
 
+## Overview
+
+DocMiracle transforms static documents into an interactive knowledge base. Users can upload documents in multiple formats (PDF, TXT, MD, CSV, and JSON), ask natural language questions, generate summaries, extract key insights, compare information across documents, and view diagrams or images detected within PDFs. By answering exclusively from the uploaded documents, DocMiracle delivers reliable, context-aware responses while minimizing AI hallucinations.
 
 
 ## Features
